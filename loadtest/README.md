@@ -20,12 +20,12 @@ sudo apt-get update && sudo apt-get install k6
 
 ## Run
 
-Always run **against the testing host**, never production. The scenarios
+Always run **against a test deployment**, never production. The scenarios
 generate enough load to take the box down.
 
 ```sh
 # Smoke test — 1 VU for 1 minute. Run this first.
-BASE_URL=https://hit-website-virtuos-openstack.uni-osnabrueck.de \
+BASE_URL=https://hit-test.example.com \
   npm run loadtest:smoke
 
 # Ramp test — find the knee. 0 -> 500 VUs over 9 min, hold 5 min, ramp down.
@@ -66,10 +66,8 @@ A scenario with any failed threshold exits non-zero, so this works in CI.
 
 ## Server-side monitoring during a test
 
-Run on the server while a scenario fires from outside. Watchpoints and
-thresholds are documented in the
-[hit-website-setup](https://gitlab.uni-osnabrueck.de/virtuos/digitale-dienste/hit-2026-website/-/blob/main/loadtest/README.md)
-repo.
+Run on the server while a scenario fires from outside: watch CPU, memory,
+database connections and the app's response times.
 
 ## Reading the output
 

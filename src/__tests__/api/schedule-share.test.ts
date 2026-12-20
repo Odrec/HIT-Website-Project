@@ -116,7 +116,7 @@ describe('POST /api/schedule/share', () => {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'x-forwarded-host': 'hit-website-virtuos-openstack.uni-osnabrueck.de',
+        'x-forwarded-host': 'hit.example.com',
         'x-forwarded-proto': 'https',
       },
       body: JSON.stringify({ eventIds: ['event1'] }),
@@ -125,7 +125,7 @@ describe('POST /api/schedule/share', () => {
     const response = await POST(request as unknown as NextRequest)
     const data = await response.json()
 
-    expect(data.url).toBe('https://hit-website-virtuos-openstack.uni-osnabrueck.de/s/abc123')
+    expect(data.url).toBe('https://hit.example.com/s/abc123')
     vi.unstubAllEnvs()
   })
 
