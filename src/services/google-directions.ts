@@ -5,7 +5,7 @@
 
 import dns from 'node:dns'
 
-// Force IPv4 so requests match the API key's IP restriction (131.173.0.0/16)
+// Force IPv4 so requests match an IPv4-only IP restriction on the API key
 dns.setDefaultResultOrder('ipv4first')
 
 export interface DirectionsResult {
