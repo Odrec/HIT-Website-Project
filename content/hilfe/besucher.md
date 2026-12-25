@@ -15,7 +15,7 @@ Auf der Seite **Veranstaltungen** finden Sie die Einstiege in alle Angebote des 
 
 In den Unterseiten können Sie weiter filtern (Veranstaltungsart, Institution, Zeit), nach Titel/Zeit sortieren und zwischen Listen-, Kachel- und Kalenderansicht wechseln.
 
-Auf der Detailseite einer Veranstaltung finden Sie im Abschnitt **„Ort"** die Schaltfläche **„Auf dem Lageplan anzeigen"**, sofern der Veranstaltungsort bekannte Koordinaten hat. Damit öffnen Sie den Lageplan der Routenplanung: Die Karte ist auf das Gebäude herangezoomt, das Gebäude ist hervorgehoben und seine Infos sind aufgeklappt. Unter der Karte finden Sie die Schaltfläche **„In Google Maps öffnen"**, mit der Sie sich vom eigenen Standort zum Gebäude navigieren lassen können; auf dem Smartphone startet in der Regel die installierte Karten-App.
+Auf der Detailseite einer Veranstaltung finden Sie im Abschnitt **„Ort"** die Schaltfläche **„Auf dem Lageplan anzeigen"**, sofern der Veranstaltungsort bekannte Koordinaten hat. Damit öffnen Sie den Lageplan der Routenplanung: Die Karte ist auf das Gebäude herangezoomt, das Gebäude ist hervorgehoben und seine Infos sind aufgeklappt. Unter der Karte finden Sie die Schaltfläche **„In Google Maps öffnen"**, mit der Sie sich vom eigenen Standort zum Gebäude navigieren lassen können; auf dem Smartphone startet in der Regel die installierte Karten-App. Dieselbe Schaltfläche steht auch direkt auf der Detailseite der Veranstaltung unter „Auf dem Lageplan anzeigen".
 
 ## Merkliste & Stundenplan
 

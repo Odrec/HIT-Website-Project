@@ -23,7 +23,7 @@ import {
   Info,
 } from 'lucide-react'
 import { formatEventDateLong, formatEventTime } from '@/lib/event-time'
-import { lageplanHref } from '@/lib/map-links'
+import { lageplanHref, googleMapsLocationUrl } from '@/lib/map-links'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -584,12 +584,27 @@ export default function EventDetailPage() {
                   Google Maps with the building name, which Google misread
                   ("11" landed near the Neumarkt instead of at the Schloss). */}
               {event.building?.latitude != null && event.building?.longitude != null && (
-                <Button asChild variant="outline" size="sm" className="w-full">
-                  <Link href={lageplanHref(event.building.slug)}>
-                    <MapIcon className="mr-2 h-4 w-4" />
-                    Auf dem Lageplan anzeigen
-                  </Link>
-                </Button>
+                <div className="space-y-2">
+                  <Button asChild variant="outline" size="sm" className="w-full">
+                    <Link href={lageplanHref(event.building.slug)}>
+                      <MapIcon className="mr-2 h-4 w-4" />
+                      Auf dem Lageplan anzeigen
+                    </Link>
+                  </Button>
+                  <Button asChild variant="outline" size="sm" className="w-full">
+                    <a
+                      href={googleMapsLocationUrl({
+                        latitude: event.building.latitude,
+                        longitude: event.building.longitude,
+                      })}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      In Google Maps öffnen
+                    </a>
+                  </Button>
+                </div>
               )}
             </CardContent>
           </Card>

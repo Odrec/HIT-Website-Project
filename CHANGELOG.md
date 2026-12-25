@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project uses [Semantic Versioning](https://semver.org/).
 
+## [0.20.3] - 2026-12-18
+
+### Added
+
+- **Events link straight to Google Maps.** Under "Auf dem Lageplan anzeigen", the "Ort" box of an
+  event now has the same "In Google Maps öffnen" button as the building details on the Lageplan,
+  so visitors can start navigation from the event page without going through the Lageplan. It
+  passes the building's coordinates, never its name, and only appears when the building has a
+  position.
+
 ## [0.20.2] - 2026-11-18
 
 Fix found while checking the live site the day before the HIT.
